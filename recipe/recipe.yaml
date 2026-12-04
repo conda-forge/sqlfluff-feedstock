@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqlfluff
-  version: 4.5.0
+  version: "4.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sqlfluff-${{ version }}.tar.gz
-  sha256: 0b0d5b2cca03e7d138b8d899249fed5fa54083e407bbd161449c0b30f901b7b8
+  sha256: a5531db24eed69908a1137e292bebad746c9cd63815c93ce7d90bfd293caa569
 
 build:
   number: 0
